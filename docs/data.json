@@ -7225,5 +7225,16 @@
     "actual_source": "chinamoney",
     "quality_note": "",
     "retrieved_at": "2026-12-14T09:16:51+08:00"
+  },
+  {
+    "date": "2026-12-15",
+    "reuters_estimate": 6.6933,
+    "official_fix": 6.7066,
+    "deviation_points": 133,
+    "forecast_url": "https://investinglive.com/central-banks/pboc-sets-usd-cny-central-rate-at-6-7066-vs-estimate-at-6-6933/",
+    "official_url": "https://www.chinamoney.com.cn/chinese/bkccpr/",
+    "actual_source": "chinamoney",
+    "quality_note": "",
+    "retrieved_at": "2026-12-15T09:16:49+08:00"
   }
 ]
